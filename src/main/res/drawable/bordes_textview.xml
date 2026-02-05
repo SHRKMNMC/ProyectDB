@@ -1,0 +1,33 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Fondo transparente -->
+    <item>
+        <shape>
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+
+    <!-- Línea superior -->
+    <item
+        android:top="0dp"
+        android:left="0dp"
+        android:right="0dp">
+        <shape>
+            <size android:height="1dp" />
+            <solid android:color="#D3D3D3" />
+        </shape>
+    </item>
+
+    <!-- Línea inferior -->
+    <item
+        android:bottom="0dp"
+        android:left="0dp"
+        android:right="0dp"
+        android:gravity="bottom">
+        <shape>
+            <size android:height="1dp" />
+            <solid android:color="#D3D3D3" />
+        </shape>
+    </item>
+
+</layer-list>

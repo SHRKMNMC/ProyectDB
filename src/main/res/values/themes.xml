@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ProyectoDB" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Aquí puedes personalizar si quieres -->
+    </style>
+
+    <style name="Theme.ProyectoDB" parent="Base.Theme.ProyectoDB" />
+</resources>
